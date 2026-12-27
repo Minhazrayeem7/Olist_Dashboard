@@ -13,17 +13,16 @@ Interactive Excel dashboards on the Brazilian Olist e-commerce dataset, built wi
 ## Dashboards
 
 ### 1. Sales Performance
-![Sales Performance dashboard](images/sales_performance.png)
 
 Customers, revenue, orders and paid orders; monthly revenue and order trend; month-over-month growth; revenue by state; top 10 product categories; order status.
 
 ### 2. Delivery and Customer Satisfaction
-![Delivery and Customer Satisfaction dashboard](images/delivery_satisfaction.png)
+
 
 On-time rate, average delivery days, average review score and cancellation rate; on-time trend; 10 slowest states; review distribution; rating of on-time vs. late orders.
 
 ### 3. Sellers and Payments
-![Sellers and Payments dashboard](images/sellers_payments.png)
+
 
 Active sellers, late carrier handover rate, payment total and average installments; payment share; installment counts; top 10 sellers by revenue.
 
